@@ -25,7 +25,7 @@ timezone: https://zones.arilyn.cc/?tz=America/Recife
 
 title: ronaldonetto # the main title
 
-tagline: Test # it will display as the subtitle
+tagline:  # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
     .
